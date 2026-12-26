@@ -245,3 +245,7 @@ Install the dependencies and run the tests:
 bundle install
 bundle exec rspec
 ```
+
+## License
+
+The gem is available as open source under the terms of the [MIT License](LICENSE.txt).
